@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+tmp/
+*.pdf
+*.png
+*.mp4
+*.mkv
